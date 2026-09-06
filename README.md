@@ -2,7 +2,7 @@
 
 # Hey, I'm Dorsa
 
-### Full-Stack Developer · UX Designer · Software Engineering Student
+### Full-Stack Developer · UX Designer
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=1D3767&center=true&vCenter=true&width=650&lines=I+build+things+for+the+web.;Clean+code.+Thoughtful+design.;Frontend+%2B+Backend+%2B+UX.;Turning+ideas+into+products." alt="Typing SVG" />
 
