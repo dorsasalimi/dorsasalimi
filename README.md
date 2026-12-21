@@ -1,6 +1,6 @@
 # Hey there, I'm Dorsa! ✨
 
-**Full-Stack Developer · UX Designer · Software Engineering Student**
+**Full-Stack Developer · UI/UX Designer**
 
 ### A little about me
 
