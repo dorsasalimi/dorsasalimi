@@ -14,15 +14,9 @@
 
 🧠 Lately, I've been exploring AI product engineering, machine learning, and the possibilities of combining intelligent systems with great user experiences.
 
-🌙 Usually at my most productive after midnight, with a few too many open tabs and probably some pizza.
+🌙 Usually at my most productive after midnight, with a few too many open tabs and probably some coffee.
 
 > Good software should feel simple, even when what's underneath isn't.
-
-### What I'm working on
-
-- 📊 **AriWise** — Developing web experiences for a trade intelligence platform, with a focus on data visualization, intuitive dashboards, and accessible information.
-- 📚 **Iran Commercial Yearbook** — Working on an interactive digital book experience with editorial layouts, immersive animations, and thoughtful interactions.
-- 🤖 **AI-powered experiences** — Exploring reusable chat interfaces and scalable frontend architecture for intelligent products.
 
 ### Currently exploring
 
